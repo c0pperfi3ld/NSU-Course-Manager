@@ -1,69 +1,57 @@
+<div align="center">
+  
 # 🎓 NSU Course Manager & Result Tracker
+**The Ultimate Academic Command Center for North South University Students**
 
-A modern, high-performance desktop application designed specifically for North South University (NSU) students to manage courses, compute real-time GPA/CGPA, simulate exam curves, generate weekly class routines, rate classrooms, and track faculty insights.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Electron](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
 
----
+*A modern, high-performance desktop application engineered to manage courses, compute real-time GPA/CGPA, simulate exam curves, generate stunning weekly routines, and track faculty insights with clinical precision.*
 
-## ✨ Features Overview
-
-### 📊 1. NSU CGPA & Grade Engine
-- **Accurate NSU Grading System**: Strictly maps percentage scores to official NSU letter grades and grade points ($4.00$ scale).
-- **Cumulative & Semester CGPA**: Instant updates on CGPA, total attempted credits, and total completed credits.
-- **Dynamic Grade Glowing**: Course cards in the sidebar glow with color-coded auras reflecting current standing (Emerald for $A/A-$, Sky Blue for $B$, Yellow for $C$, Red for $D/F$).
-
-### 🎚️ 2. Real-Time Assessment & Curve Modeling
-- **Weighted Assessment Categories**: Quizzes, Midterms, Assignments, Projects, Finals, and Labs.
-- **Best-of-$N$ Drop System**: Automatically drops lowest scores according to course assessment policies.
-- **Precision Controls**: Dual input modes with smooth range sliders and direct numerical inputs. Visual percentage tick markers ($0\%$, $25\%$, $50\%$, $75\%$, $100\%$) guide score sliding.
-- **Curve Simulator**: Simulate grade boosts with custom curve values (+marks) to observe target grade shifts.
-
-### 🎯 3. Target Grade Projections & Gap Analytics
-- **Deficit & Gap Analysis**: Bluntly calculates exact marks missing to attain higher letter grades ($A$, $A-$, $B+$, etc.).
-- **Required Remaining Score Calculator**: Determines the exact percentage needed across upcoming exams to achieve desired grades.
-
-### 🗓️ 4. Visual Routine Maker (8 AM – 9 PM)
-- **Automatic Schedule Mapping**: Automatically parses course days (`ST`, `MW`, `RA`) and class time intervals into a weekly grid.
-- **Course Color Hashing**: Each course generates a unique, persistent color palette for fast identification.
-- **Time-of-Day Gradient**: Background shifts seamlessly from cool morning blues (8 AM) through warm noon yellows to evening sunset tones.
-- **Semester Filtering**: Filter and view weekly schedules isolated by semester.
-- **Faculty Badges**: Quick view of assigned faculty initials and classrooms right inside each routine block.
-
-### 🏫 5. Classroom & Room Tracker
-- **5-Star Room Rating System**: Rate lecture halls and labs with half-star granularity.
-- **Pros, Cons & Tips**: Maintain notes on air conditioning, seating, projector quality, power outlets, and optimal seats.
-- **Room History**: See every course you have attended in each classroom.
-
-### 👨‍🏫 6. Faculty Directory
-- **Faculty Profile Cards**: Track faculty initials, full names, designations, emails, and student feedback.
-- **Interactive Ratings & Remarks**: Keep records of teaching styles, grading strictness, and exam patterns.
-
-### 🎨 7. 10 Premium Dark Themes
-Switch instantly between 10 hand-crafted themes:
-- **Obsidian Dark**
-- **Midnight Blue**
-- **Charcoal**
-- **Deep Forest**
-- **Slate**
-- **Mocha**
-- **Nord Dark**
-- **Dracula**
-- **Solarized Dark**
-- **Tokyo Night**
-
-### 💾 8. Attendance & Data Management
-- **Attendance Logging**: Session-by-session attendance tracking with date and status.
-- **Automated Local Backups**: Regular auto-backups to local JSON storage.
-- **Import / Export**: Full data backup and restore via standard JSON files.
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## ✨ Spectacular Features
 
-- **Framework**: React 18 + Vite
-- **Desktop Runtime**: Electron
-- **State Management**: Zustand with persistent storage
-- **Styling**: Modern CSS variables, glassmorphism, responsive grid & flexbox layouts
-- **Icons & Typography**: Clean modern system typography (Anthropic-style design)
+### 📊 The Advanced Grading Engine
+- **Official NSU Standard**: Strictly adheres to the North South University 4.0 grading system mapping.
+- **Dynamic Luminous UI**: Course cards emit a real-time, color-coded aura based on your live standing (🟢 Emerald for A, 🔵 Sky Blue for B, 🟡 Yellow for C, 🔴 Crimson for D/F).
+- **Instant Analytics**: Dashboard hero metrics instantly compute Cumulative GPA, Attempted Credits, and Completed Credits across all isolated semesters.
+
+### 🎚️ Precision Assessment & Curve Modeling
+- **Dual-Input Precision**: Adjust your scores via smooth visual sliders or exact numerical type-ins. Visual markers (0%, 25%, 50%, 75%, 100%) anchor your workflow.
+- **Best-of-N Drops**: Automatically isolates and drops your lowest scores (e.g., Best 3 out of 4 quizzes) based on course-specific rules.
+- **Curve Simulator**: Inject theoretical curve marks into your total and instantly see the cascading effects on your letter grade.
+
+### 🎯 Gap Analytics & Target Projections
+- **The "Missing Marks" Engine**: Eliminate guesswork. The algorithm bluntly calculates the exact absolute marks required from your remaining assessments to secure the next letter grade.
+- **Safe Zones**: Instantly calculates if you have already mathematically secured a specific minimum grade regardless of future exams.
+
+### 🗓️ Cinematic Visual Routine Maker
+- **Smart Matrix Generation**: Auto-parses your ST, MW, and RA schedules into a fully interactive 8:00 AM to 9:00 PM weekly grid.
+- **Time-of-Day Gradients**: The timeline physically shifts background tones from cool morning blues (8 AM) to warm noon yellows, terminating in evening sunsets (9 PM).
+- **Course Color Hashing**: Every unique course code automatically generates and binds to a persistent, mathematically-derived HSL color palette.
+- **Glassmorphic Blocks**: Faculty initials, room numbers, and timings are beautifully embedded in floating, hover-reactive blocks.
+
+### 🏫 Room Tracker & Faculty Intelligence
+- **5-Star Room Matrix**: Rate lecture halls and labs based on AC quality, seating, and projector visibility. Keep detailed notes on optimal seating.
+- **Faculty Directory**: Maintain a secure, local database of your professors, their grading habits, contact info, and teaching styles for strategic future registration.
+
+### 🎨 10 Premium Dark Themes
+Ditch the eye strain. Switch seamlessly in real-time between 10 meticulously crafted aesthetics:
+> *Obsidian Dark • Midnight Blue • Charcoal • Deep Forest • Slate • Mocha • Nord Dark • Dracula • Solarized Dark • Tokyo Night*
+
+---
+
+## 🛠️ Tech Stack & Architecture
+
+Built with a focus on absolute performance, zero lag, and modern UI/UX principles.
+- **Frontend**: React 18 powered by Vite for instant HMR.
+- **Desktop Runtime**: Electron JS (Frameless, custom window controls, zero background throttling).
+- **State Management**: Zustand (blazing fast, un-opinionated state bound to persistent local JSON storage).
+- **Styling**: Pure, optimized CSS with advanced variables, flex-grids, and Anthropic/Inter typography.
 
 ---
 
@@ -87,16 +75,16 @@ Switch instantly between 10 hand-crafted themes:
    ```
 
 3. **Run in Development Mode:**
-   - Run web preview:
+   - Run the React environment:
      ```bash
      npm run dev
      ```
-   - Run desktop Electron application:
+   - Launch the Electron desktop wrapper:
      ```bash
      npm run electron:dev
      ```
 
-4. **Build Production Package:**
+4. **Build Production Application:**
    ```bash
    npm run build
    ```
@@ -107,17 +95,17 @@ Switch instantly between 10 hand-crafted themes:
 
 | Letter Grade | Grade Points | Percentage Range |
 | :--- | :--- | :--- |
-| **A** | 4.00 | 93% – 100% |
+| **A**  | 4.00 | 93% – 100% |
 | **A-** | 3.70 | 90% – 92% |
 | **B+** | 3.30 | 87% – 89% |
-| **B** | 3.00 | 83% – 86% |
+| **B**  | 3.00 | 83% – 86% |
 | **B-** | 2.70 | 80% – 82% |
 | **C+** | 2.30 | 77% – 79% |
-| **C** | 2.00 | 73% – 76% |
+| **C**  | 2.00 | 73% – 76% |
 | **C-** | 1.70 | 70% – 72% |
 | **D+** | 1.30 | 67% – 69% |
-| **D** | 1.00 | 60% – 66% |
-| **F** | 0.00 | Below 60% |
+| **D**  | 1.00 | 60% – 66% |
+| **F**  | 0.00 | Below 60% |
 
 ---
 
